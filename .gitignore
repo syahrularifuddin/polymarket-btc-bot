@@ -1,0 +1,5 @@
+.venv/
+data/*.jsonl
+.env
+__pycache__/
+*.pyc
