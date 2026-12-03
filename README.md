@@ -246,3 +246,7 @@ Prediction markets are gambling. This software can lose money quickly and is
 provided with no warranty. You are responsible for your own funds, for complying
 with Polymarket's terms and the laws where you live, and for any tax owed. If you
 cannot afford to lose the money, do not run it live.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
